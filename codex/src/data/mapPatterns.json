@@ -1,0 +1,274 @@
+{
+  "outdoorMapCount": 106,
+  "indoorMapCount": 214,
+  "townSizes": {
+    "avgWidth": 54,
+    "avgHeight": 53,
+    "medianWidth": 52,
+    "medianHeight": 44
+  },
+  "indoorSizes": {
+    "avgWidth": 22,
+    "avgHeight": 18
+  },
+  "townMapNames": [
+    {
+      "id": 3,
+      "name": "Lavender Town",
+      "w": 38,
+      "h": 29
+    },
+    {
+      "id": 4,
+      "name": "Celadon City",
+      "w": 60,
+      "h": 54
+    },
+    {
+      "id": 5,
+      "name": "Fuchsia City",
+      "w": 52,
+      "h": 48
+    },
+    {
+      "id": 10,
+      "name": "Route 1",
+      "w": 52,
+      "h": 40
+    },
+    {
+      "id": 22,
+      "name": "Route 5",
+      "w": 48,
+      "h": 36
+    },
+    {
+      "id": 23,
+      "name": "Route 6",
+      "w": 50,
+      "h": 42
+    },
+    {
+      "id": 24,
+      "name": "Route 7",
+      "w": 29,
+      "h": 49
+    },
+    {
+      "id": 28,
+      "name": "Vermilion Port",
+      "w": 53,
+      "h": 30
+    },
+    {
+      "id": 37,
+      "name": "Route 16",
+      "w": 39,
+      "h": 58
+    },
+    {
+      "id": 39,
+      "name": "Route 18",
+      "w": 60,
+      "h": 43
+    },
+    {
+      "id": 43,
+      "name": "Seafoam Islands",
+      "w": 48,
+      "h": 32
+    },
+    {
+      "id": 44,
+      "name": "Seafoam Islands B2F",
+      "w": 48,
+      "h": 31
+    },
+    {
+      "id": 45,
+      "name": "Seafoam Islands B1F",
+      "w": 48,
+      "h": 29
+    },
+    {
+      "id": 46,
+      "name": "Seafoam Islands B3F",
+      "w": 48,
+      "h": 32
+    },
+    {
+      "id": 47,
+      "name": "Seafoam Islands B4F",
+      "w": 48,
+      "h": 33
+    },
+    {
+      "id": 49,
+      "name": "Route 22",
+      "w": 58,
+      "h": 40
+    },
+    {
+      "id": 56,
+      "name": "Viridian City",
+      "w": 52,
+      "h": 40
+    },
+    {
+      "id": 57,
+      "name": "Pewter City",
+      "w": 60,
+      "h": 46
+    },
+    {
+      "id": 59,
+      "name": "Vermilion City",
+      "w": 53,
+      "h": 48
+    },
+    {
+      "id": 70,
+      "name": "Route 2",
+      "w": 54,
+      "h": 50
+    },
+    {
+      "id": 90,
+      "name": "Slowpoke Well",
+      "w": 40,
+      "h": 40
+    },
+    {
+      "id": 91,
+      "name": "Slowpoke Well 1BF",
+      "w": 58,
+      "h": 48
+    },
+    {
+      "id": 92,
+      "name": "Slowpoke Well B2F",
+      "w": 42,
+      "h": 42
+    },
+    {
+      "id": 103,
+      "name": "Mt. Silver Peak",
+      "w": 46,
+      "h": 46
+    },
+    {
+      "id": 137,
+      "name": "Ice Path B3F",
+      "w": 56,
+      "h": 48
+    },
+    {
+      "id": 146,
+      "name": "South Rock Cave",
+      "w": 54,
+      "h": 39
+    },
+    {
+      "id": 147,
+      "name": "Abandoned Mine",
+      "w": 53,
+      "h": 40
+    },
+    {
+      "id": 148,
+      "name": "Abandoned Mine B1F",
+      "w": 52,
+      "h": 40
+    },
+    {
+      "id": 149,
+      "name": "Abandoned Mine B2F",
+      "w": 59,
+      "h": 51
+    },
+    {
+      "id": 150,
+      "name": "Abandoned Mine B3F",
+      "w": 40,
+      "h": 40
+    },
+    {
+      "id": 151,
+      "name": "Abandoned Mine B4F",
+      "w": 40,
+      "h": 40
+    },
+    {
+      "id": 152,
+      "name": "North Rock Cave",
+      "w": 52,
+      "h": 32
+    },
+    {
+      "id": 238,
+      "name": "숨겨진 정원",
+      "w": 40,
+      "h": 25
+    },
+    {
+      "id": 240,
+      "name": "페 건설장",
+      "w": 35,
+      "h": 25
+    },
+    {
+      "id": 241,
+      "name": "MAP241",
+      "w": 35,
+      "h": 29
+    },
+    {
+      "id": 242,
+      "name": "들판 에리어",
+      "w": 30,
+      "h": 30
+    },
+    {
+      "id": 243,
+      "name": "늪지 에리어",
+      "w": 30,
+      "h": 25
+    },
+    {
+      "id": 244,
+      "name": "타이가 에리어",
+      "w": 30,
+      "h": 25
+    },
+    {
+      "id": 245,
+      "name": "MAP245",
+      "w": 30,
+      "h": 30
+    },
+    {
+      "id": 248,
+      "name": "MAP248",
+      "w": 30,
+      "h": 25
+    },
+    {
+      "id": 251,
+      "name": "MAP251",
+      "w": 40,
+      "h": 30
+    },
+    {
+      "id": 362,
+      "name": "MAP362",
+      "w": 40,
+      "h": 30
+    },
+    {
+      "id": 370,
+      "name": "MAP370",
+      "w": 30,
+      "h": 27
+    }
+  ]
+}

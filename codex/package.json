@@ -1,0 +1,52 @@
+{
+  "name": "codex",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "lan:go": "expo start --lan --go",
+    "tunnel": "expo start --tunnel",
+    "tunnel:go": "expo start --tunnel --go",
+    "tunnel:go:clear": "expo start --tunnel --go --clear",
+    "tunnel:dev": "expo start --tunnel --dev-client",
+    "tunnel:auto": "node scripts/startTunnelAutoPort.js",
+    "dev": "expo start --dev-client",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "proxy": "node server/openai-proxy.js",
+    "tiles:grass": "node scripts/buildGrassTiles.js",
+    "sprite:transparent": "node scripts/makeTransparentPng.js assets/player.png assets/player-transparent.png",
+    "sprite:player": "node scripts/generatePlayerSprite.js",
+    "sprite:player32": "node scripts/normalizePlayerSprite32.js src/assets/sprites/player32.png 32",
+    "sprite:player64": "node scripts/normalizePlayerSprite32.js src/assets/sprites/player32.png 64",
+    "sprite:player128": "node scripts/normalizePlayerSprite32.js src/assets/sprites/player32.png 128"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-navigation/native": "^7.1.27",
+    "@react-navigation/native-stack": "^7.9.1",
+    "@shopify/react-native-skia": "2.2.12",
+    "cors": "^2.8.5",
+    "expo": "~54.0.31",
+    "expo-av": "^16.0.8",
+    "expo-dev-client": "~6.0.20",
+    "expo-speech": "^14.0.8",
+    "expo-status-bar": "~3.0.9",
+    "express": "^4.22.1",
+    "multer": "^1.4.5-lts.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-safe-area-context": "^5.6.2",
+    "react-native-screens": "~4.16.0",
+    "react-native-web": "^0.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "jimp": "^1.6.0",
+    "pngjs": "^7.0.0",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}

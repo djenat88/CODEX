@@ -1,0 +1,129 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "CODEX: proxy (8787)",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"--prefix",
+				"${workspaceFolder}/codex",
+				"run",
+				"proxy"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "CODEX: web",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"--prefix",
+				"${workspaceFolder}/codex",
+				"run",
+				"web"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "CODEX: install (npm)",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"--prefix",
+				"${workspaceFolder}/codex",
+				"install"
+			],
+			"problemMatcher": []
+		},
+		{
+			"label": "CODEX: tunnel (19001)",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"--prefix",
+				"${workspaceFolder}/codex",
+				"run",
+				"tunnel:go",
+				"--",
+				"--port",
+				"19001"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CODEX: tunnel (dev-client)",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"--prefix",
+				"${workspaceFolder}/codex",
+				"run",
+				"tunnel:dev"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CODEX: tunnel (Expo Go, clear cache)",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"--prefix",
+				"${workspaceFolder}/codex",
+				"run",
+				"tunnel:go:clear"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CODEX: lan (Expo Go)",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"--prefix",
+				"${workspaceFolder}/codex",
+				"run",
+				"lan:go"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CODEX: tunnel (auto port)",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"${workspaceFolder}/codex/scripts/startTunnelAutoPort.js"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}/codex"
+			},
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CODEX: dev-client",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"--prefix",
+				"${workspaceFolder}/codex",
+				"run",
+				"dev"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

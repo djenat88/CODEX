@@ -1,0 +1,3106 @@
+[
+  {
+    "id": 1,
+    "name": "Intro",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 2
+  },
+  {
+    "id": 2,
+    "name": "Kanto Remastered",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 21,
+    "eventCount": 0
+  },
+  {
+    "id": 3,
+    "name": "Lavender Town",
+    "width": 38,
+    "height": 29,
+    "tilesetId": 21,
+    "eventCount": 11
+  },
+  {
+    "id": 4,
+    "name": "Celadon City",
+    "width": 60,
+    "height": 54,
+    "tilesetId": 21,
+    "eventCount": 40
+  },
+  {
+    "id": 5,
+    "name": "Fuchsia City",
+    "width": 52,
+    "height": 48,
+    "tilesetId": 21,
+    "eventCount": 23
+  },
+  {
+    "id": 6,
+    "name": "Saffron City",
+    "width": 76,
+    "height": 62,
+    "tilesetId": 21,
+    "eventCount": 41
+  },
+  {
+    "id": 7,
+    "name": "Cinnabar Island",
+    "width": 68,
+    "height": 44,
+    "tilesetId": 21,
+    "eventCount": 15
+  },
+  {
+    "id": 8,
+    "name": "Indigo Plateau",
+    "width": 35,
+    "height": 20,
+    "tilesetId": 21,
+    "eventCount": 3
+  },
+  {
+    "id": 9,
+    "name": "Routes",
+    "width": 33,
+    "height": 15,
+    "tilesetId": 21,
+    "eventCount": 0
+  },
+  {
+    "id": 10,
+    "name": "Route 1",
+    "width": 52,
+    "height": 40,
+    "tilesetId": 21,
+    "eventCount": 9
+  },
+  {
+    "id": 11,
+    "name": "Route 2",
+    "width": 52,
+    "height": 80,
+    "tilesetId": 21,
+    "eventCount": 20
+  },
+  {
+    "id": 12,
+    "name": "Viridian Forest",
+    "width": 76,
+    "height": 80,
+    "tilesetId": 21,
+    "eventCount": 29
+  },
+  {
+    "id": 13,
+    "name": "Diglett's Cave",
+    "width": 26,
+    "height": 24,
+    "tilesetId": 22,
+    "eventCount": 2
+  },
+  {
+    "id": 14,
+    "name": "Diglett's Cave B1F",
+    "width": 97,
+    "height": 84,
+    "tilesetId": 22,
+    "eventCount": 9
+  },
+  {
+    "id": 15,
+    "name": "Diglett's Cave",
+    "width": 26,
+    "height": 24,
+    "tilesetId": 22,
+    "eventCount": 3
+  },
+  {
+    "id": 16,
+    "name": "Route 3",
+    "width": 100,
+    "height": 84,
+    "tilesetId": 21,
+    "eventCount": 11
+  },
+  {
+    "id": 17,
+    "name": "Route 4",
+    "width": 108,
+    "height": 44,
+    "tilesetId": 21,
+    "eventCount": 7
+  },
+  {
+    "id": 18,
+    "name": "Mt. Moon",
+    "width": 64,
+    "height": 52,
+    "tilesetId": 22,
+    "eventCount": 12
+  },
+  {
+    "id": 19,
+    "name": "Mt. Moon B1F",
+    "width": 61,
+    "height": 49,
+    "tilesetId": 22,
+    "eventCount": 9
+  },
+  {
+    "id": 20,
+    "name": "Mt. Moon B2F",
+    "width": 64,
+    "height": 52,
+    "tilesetId": 22,
+    "eventCount": 11
+  },
+  {
+    "id": 21,
+    "name": "Alyssum Island",
+    "width": 64,
+    "height": 48,
+    "tilesetId": 21,
+    "eventCount": 0
+  },
+  {
+    "id": 22,
+    "name": "Route 5",
+    "width": 48,
+    "height": 36,
+    "tilesetId": 21,
+    "eventCount": 3
+  },
+  {
+    "id": 23,
+    "name": "Route 6",
+    "width": 50,
+    "height": 42,
+    "tilesetId": 21,
+    "eventCount": 14
+  },
+  {
+    "id": 24,
+    "name": "Route 7",
+    "width": 29,
+    "height": 49,
+    "tilesetId": 21,
+    "eventCount": 11
+  },
+  {
+    "id": 25,
+    "name": "8번 도로",
+    "width": 69,
+    "height": 29,
+    "tilesetId": 21,
+    "eventCount": 37
+  },
+  {
+    "id": 26,
+    "name": "Route 9",
+    "width": 69,
+    "height": 44,
+    "tilesetId": 21,
+    "eventCount": 10
+  },
+  {
+    "id": 27,
+    "name": "Route 10",
+    "width": 38,
+    "height": 90,
+    "tilesetId": 21,
+    "eventCount": 11
+  },
+  {
+    "id": 28,
+    "name": "Vermilion Port",
+    "width": 53,
+    "height": 30,
+    "tilesetId": 21,
+    "eventCount": 9
+  },
+  {
+    "id": 29,
+    "name": "Rock Tunnel",
+    "width": 65,
+    "height": 60,
+    "tilesetId": 22,
+    "eventCount": 15
+  },
+  {
+    "id": 30,
+    "name": "Rock Tunnel B1F",
+    "width": 65,
+    "height": 55,
+    "tilesetId": 22,
+    "eventCount": 16
+  },
+  {
+    "id": 31,
+    "name": "Route 11",
+    "width": 76,
+    "height": 40,
+    "tilesetId": 21,
+    "eventCount": 31
+  },
+  {
+    "id": 32,
+    "name": "Route 12",
+    "width": 38,
+    "height": 113,
+    "tilesetId": 21,
+    "eventCount": 11
+  },
+  {
+    "id": 33,
+    "name": "Route 13",
+    "width": 80,
+    "height": 26,
+    "tilesetId": 21,
+    "eventCount": 12
+  },
+  {
+    "id": 34,
+    "name": "Route 14",
+    "width": 26,
+    "height": 67,
+    "tilesetId": 21,
+    "eventCount": 13
+  },
+  {
+    "id": 35,
+    "name": "Building Center",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 11
+  },
+  {
+    "id": 36,
+    "name": "Route 15",
+    "width": 72,
+    "height": 65,
+    "tilesetId": 21,
+    "eventCount": 15
+  },
+  {
+    "id": 37,
+    "name": "Route 16",
+    "width": 39,
+    "height": 58,
+    "tilesetId": 21,
+    "eventCount": 15
+  },
+  {
+    "id": 38,
+    "name": "Route 17",
+    "width": 46,
+    "height": 178,
+    "tilesetId": 21,
+    "eventCount": 26
+  },
+  {
+    "id": 39,
+    "name": "Route 18",
+    "width": 60,
+    "height": 43,
+    "tilesetId": 21,
+    "eventCount": 7
+  },
+  {
+    "id": 40,
+    "name": "Route 19",
+    "width": 52,
+    "height": 144,
+    "tilesetId": 21,
+    "eventCount": 13
+  },
+  {
+    "id": 41,
+    "name": "Room 1",
+    "width": 20,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 42,
+    "name": "Route 20",
+    "width": 102,
+    "height": 44,
+    "tilesetId": 21,
+    "eventCount": 7
+  },
+  {
+    "id": 43,
+    "name": "Seafoam Islands",
+    "width": 48,
+    "height": 32,
+    "tilesetId": 22,
+    "eventCount": 12
+  },
+  {
+    "id": 44,
+    "name": "Seafoam Islands B2F",
+    "width": 48,
+    "height": 31,
+    "tilesetId": 22,
+    "eventCount": 13
+  },
+  {
+    "id": 45,
+    "name": "Seafoam Islands B1F",
+    "width": 48,
+    "height": 29,
+    "tilesetId": 22,
+    "eventCount": 14
+  },
+  {
+    "id": 46,
+    "name": "Seafoam Islands B3F",
+    "width": 48,
+    "height": 32,
+    "tilesetId": 22,
+    "eventCount": 8
+  },
+  {
+    "id": 47,
+    "name": "Seafoam Islands B4F",
+    "width": 48,
+    "height": 33,
+    "tilesetId": 22,
+    "eventCount": 9
+  },
+  {
+    "id": 48,
+    "name": "Route 21",
+    "width": 44,
+    "height": 100,
+    "tilesetId": 21,
+    "eventCount": 6
+  },
+  {
+    "id": 49,
+    "name": "Route 22",
+    "width": 58,
+    "height": 40,
+    "tilesetId": 21,
+    "eventCount": 12
+  },
+  {
+    "id": 50,
+    "name": "Route 23",
+    "width": 42,
+    "height": 160,
+    "tilesetId": 21,
+    "eventCount": 18
+  },
+  {
+    "id": 51,
+    "name": "Route 24",
+    "width": 48,
+    "height": 44,
+    "tilesetId": 9,
+    "eventCount": 3
+  },
+  {
+    "id": 52,
+    "name": "Route 25",
+    "width": 72,
+    "height": 30,
+    "tilesetId": 21,
+    "eventCount": 14
+  },
+  {
+    "id": 53,
+    "name": "Room 2",
+    "width": 20,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 54,
+    "name": "Towns",
+    "width": 30,
+    "height": 15,
+    "tilesetId": 21,
+    "eventCount": 0
+  },
+  {
+    "id": 55,
+    "name": "태초마을",
+    "width": 52,
+    "height": 20,
+    "tilesetId": 21,
+    "eventCount": 11
+  },
+  {
+    "id": 56,
+    "name": "Viridian City",
+    "width": 52,
+    "height": 40,
+    "tilesetId": 21,
+    "eventCount": 19
+  },
+  {
+    "id": 57,
+    "name": "Pewter City",
+    "width": 60,
+    "height": 46,
+    "tilesetId": 21,
+    "eventCount": 15
+  },
+  {
+    "id": 58,
+    "name": "Cerulean City",
+    "width": 48,
+    "height": 48,
+    "tilesetId": 9,
+    "eventCount": 15
+  },
+  {
+    "id": 59,
+    "name": "Vermilion City",
+    "width": 53,
+    "height": 48,
+    "tilesetId": 21,
+    "eventCount": 23
+  },
+  {
+    "id": 60,
+    "name": "Room 3",
+    "width": 20,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 61,
+    "name": "Room 4",
+    "width": 20,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 62,
+    "name": "Champion Room",
+    "width": 20,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 63,
+    "name": "Hall of Fame",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 64,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 8
+  },
+  {
+    "id": 65,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 4
+  },
+  {
+    "id": 66,
+    "name": "Gym",
+    "width": 40,
+    "height": 18,
+    "tilesetId": 25,
+    "eventCount": 40
+  },
+  {
+    "id": 67,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 68,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 69,
+    "name": "Library",
+    "width": 30,
+    "height": 20,
+    "tilesetId": 25,
+    "eventCount": 25
+  },
+  {
+    "id": 70,
+    "name": "Route 2",
+    "width": 54,
+    "height": 50,
+    "tilesetId": 21,
+    "eventCount": 14
+  },
+  {
+    "id": 71,
+    "name": "Gate",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 72,
+    "name": "Intro2",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 2
+  },
+  {
+    "id": 73,
+    "name": "Gate 1",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 10
+  },
+  {
+    "id": 74,
+    "name": "NEON",
+    "width": 30,
+    "height": 20,
+    "tilesetId": 25,
+    "eventCount": 15
+  },
+  {
+    "id": 75,
+    "name": "포켓몬의 쉼터",
+    "width": 30,
+    "height": 20,
+    "tilesetId": 25,
+    "eventCount": 10
+  },
+  {
+    "id": 76,
+    "name": "Johto Enhanced",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 23,
+    "eventCount": 0
+  },
+  {
+    "id": 77,
+    "name": "Towns",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 23,
+    "eventCount": 0
+  },
+  {
+    "id": 78,
+    "name": "Routes",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 23,
+    "eventCount": 0
+  },
+  {
+    "id": 79,
+    "name": "New Bark Town",
+    "width": 22,
+    "height": 48,
+    "tilesetId": 23,
+    "eventCount": 10
+  },
+  {
+    "id": 80,
+    "name": "Cherrygrove City",
+    "width": 86,
+    "height": 55,
+    "tilesetId": 23,
+    "eventCount": 21
+  },
+  {
+    "id": 81,
+    "name": "Violet City",
+    "width": 70,
+    "height": 49,
+    "tilesetId": 23,
+    "eventCount": 18
+  },
+  {
+    "id": 82,
+    "name": "Azalea Town",
+    "width": 58,
+    "height": 54,
+    "tilesetId": 23,
+    "eventCount": 16
+  },
+  {
+    "id": 83,
+    "name": "Goldenrod City",
+    "width": 64,
+    "height": 47,
+    "tilesetId": 23,
+    "eventCount": 22
+  },
+  {
+    "id": 84,
+    "name": "Ecruteak City",
+    "width": 82,
+    "height": 64,
+    "tilesetId": 23,
+    "eventCount": 20
+  },
+  {
+    "id": 85,
+    "name": "Olivine City",
+    "width": 72,
+    "height": 70,
+    "tilesetId": 23,
+    "eventCount": 26
+  },
+  {
+    "id": 86,
+    "name": "Cianwood City",
+    "width": 42,
+    "height": 66,
+    "tilesetId": 23,
+    "eventCount": 16
+  },
+  {
+    "id": 87,
+    "name": "Mahogany Town",
+    "width": 47,
+    "height": 52,
+    "tilesetId": 23,
+    "eventCount": 10
+  },
+  {
+    "id": 88,
+    "name": "Blackthorn City",
+    "width": 65,
+    "height": 76,
+    "tilesetId": 23,
+    "eventCount": 17
+  },
+  {
+    "id": 89,
+    "name": "Ilex Forest",
+    "width": 120,
+    "height": 86,
+    "tilesetId": 23,
+    "eventCount": 16
+  },
+  {
+    "id": 90,
+    "name": "Slowpoke Well",
+    "width": 40,
+    "height": 40,
+    "tilesetId": 22,
+    "eventCount": 3
+  },
+  {
+    "id": 91,
+    "name": "Slowpoke Well 1BF",
+    "width": 58,
+    "height": 48,
+    "tilesetId": 22,
+    "eventCount": 2
+  },
+  {
+    "id": 92,
+    "name": "Slowpoke Well B2F",
+    "width": 42,
+    "height": 42,
+    "tilesetId": 22,
+    "eventCount": 2
+  },
+  {
+    "id": 93,
+    "name": "Tower Path",
+    "width": 64,
+    "height": 64,
+    "tilesetId": 24,
+    "eventCount": 4
+  },
+  {
+    "id": 94,
+    "name": "Olivine Marina",
+    "width": 56,
+    "height": 67,
+    "tilesetId": 24,
+    "eventCount": 3
+  },
+  {
+    "id": 95,
+    "name": "Cliff Edge Gate",
+    "width": 68,
+    "height": 68,
+    "tilesetId": 22,
+    "eventCount": 6
+  },
+  {
+    "id": 96,
+    "name": "Dragon's Den",
+    "width": 94,
+    "height": 94,
+    "tilesetId": 22,
+    "eventCount": 7
+  },
+  {
+    "id": 97,
+    "name": "Whiteport Town",
+    "width": 54,
+    "height": 40,
+    "tilesetId": 23,
+    "eventCount": 8
+  },
+  {
+    "id": 98,
+    "name": "Route 26",
+    "width": 48,
+    "height": 118,
+    "tilesetId": 23,
+    "eventCount": 9
+  },
+  {
+    "id": 99,
+    "name": "Route 27",
+    "width": 182,
+    "height": 48,
+    "tilesetId": 23,
+    "eventCount": 11
+  },
+  {
+    "id": 100,
+    "name": "Tohjo Falls",
+    "width": 70,
+    "height": 55,
+    "tilesetId": 22,
+    "eventCount": 2
+  },
+  {
+    "id": 101,
+    "name": "Route 28",
+    "width": 58,
+    "height": 42,
+    "tilesetId": 23,
+    "eventCount": 4
+  },
+  {
+    "id": 102,
+    "name": "Mt. Silver",
+    "width": 54,
+    "height": 42,
+    "tilesetId": 23,
+    "eventCount": 2
+  },
+  {
+    "id": 103,
+    "name": "Mt. Silver Peak",
+    "width": 46,
+    "height": 46,
+    "tilesetId": 22,
+    "eventCount": 6
+  },
+  {
+    "id": 104,
+    "name": "Route 29",
+    "width": 84,
+    "height": 38,
+    "tilesetId": 23,
+    "eventCount": 8
+  },
+  {
+    "id": 105,
+    "name": "Route 30",
+    "width": 65,
+    "height": 61,
+    "tilesetId": 23,
+    "eventCount": 6
+  },
+  {
+    "id": 106,
+    "name": "Route 31",
+    "width": 73,
+    "height": 63,
+    "tilesetId": 23,
+    "eventCount": 8
+  },
+  {
+    "id": 107,
+    "name": "Dark Cave West",
+    "width": 98,
+    "height": 98,
+    "tilesetId": 22,
+    "eventCount": 13
+  },
+  {
+    "id": 108,
+    "name": "Route 32",
+    "width": 54,
+    "height": 75,
+    "tilesetId": 23,
+    "eventCount": 11
+  },
+  {
+    "id": 109,
+    "name": "Route 33",
+    "width": 60,
+    "height": 62,
+    "tilesetId": 23,
+    "eventCount": 5
+  },
+  {
+    "id": 110,
+    "name": "Union Cave",
+    "width": 86,
+    "height": 86,
+    "tilesetId": 22,
+    "eventCount": 12
+  },
+  {
+    "id": 111,
+    "name": "Union Cave B1F",
+    "width": 86,
+    "height": 86,
+    "tilesetId": 22,
+    "eventCount": 11
+  },
+  {
+    "id": 112,
+    "name": "Union Cave B2F",
+    "width": 86,
+    "height": 86,
+    "tilesetId": 22,
+    "eventCount": 5
+  },
+  {
+    "id": 113,
+    "name": "Route 34",
+    "width": 64,
+    "height": 58,
+    "tilesetId": 23,
+    "eventCount": 9
+  },
+  {
+    "id": 114,
+    "name": "Route 35",
+    "width": 84,
+    "height": 51,
+    "tilesetId": 23,
+    "eventCount": 8
+  },
+  {
+    "id": 115,
+    "name": "National Park",
+    "width": 86,
+    "height": 92,
+    "tilesetId": 23,
+    "eventCount": 20
+  },
+  {
+    "id": 116,
+    "name": "Route 36",
+    "width": 76,
+    "height": 27,
+    "tilesetId": 23,
+    "eventCount": 8
+  },
+  {
+    "id": 117,
+    "name": "Route 37",
+    "width": 76,
+    "height": 23,
+    "tilesetId": 23,
+    "eventCount": 4
+  },
+  {
+    "id": 118,
+    "name": "Route 38",
+    "width": 98,
+    "height": 39,
+    "tilesetId": 23,
+    "eventCount": 12
+  },
+  {
+    "id": 119,
+    "name": "Route 39",
+    "width": 46,
+    "height": 34,
+    "tilesetId": 23,
+    "eventCount": 3
+  },
+  {
+    "id": 120,
+    "name": "Route 40",
+    "width": 48,
+    "height": 78,
+    "tilesetId": 23,
+    "eventCount": 2
+  },
+  {
+    "id": 121,
+    "name": "Battle Tower",
+    "width": 52,
+    "height": 60,
+    "tilesetId": 23,
+    "eventCount": 0
+  },
+  {
+    "id": 122,
+    "name": "Route 41",
+    "width": 70,
+    "height": 98,
+    "tilesetId": 23,
+    "eventCount": 7
+  },
+  {
+    "id": 123,
+    "name": "Whirl Islands",
+    "width": 76,
+    "height": 68,
+    "tilesetId": 22,
+    "eventCount": 11
+  },
+  {
+    "id": 124,
+    "name": "Whirl Islands B1F",
+    "width": 92,
+    "height": 85,
+    "tilesetId": 22,
+    "eventCount": 15
+  },
+  {
+    "id": 125,
+    "name": "Whirl Islands B2F",
+    "width": 54,
+    "height": 78,
+    "tilesetId": 22,
+    "eventCount": 19
+  },
+  {
+    "id": 126,
+    "name": "Whirl Islands B3F",
+    "width": 52,
+    "height": 82,
+    "tilesetId": 22,
+    "eventCount": 13
+  },
+  {
+    "id": 127,
+    "name": "Route 42",
+    "width": 82,
+    "height": 52,
+    "tilesetId": 23,
+    "eventCount": 11
+  },
+  {
+    "id": 128,
+    "name": "Mt. Mortar",
+    "width": 110,
+    "height": 100,
+    "tilesetId": 22,
+    "eventCount": 15
+  },
+  {
+    "id": 129,
+    "name": "Mt. Mortar B1F",
+    "width": 110,
+    "height": 100,
+    "tilesetId": 22,
+    "eventCount": 41
+  },
+  {
+    "id": 130,
+    "name": "Mt. Mortar B2F",
+    "width": 90,
+    "height": 98,
+    "tilesetId": 22,
+    "eventCount": 8
+  },
+  {
+    "id": 131,
+    "name": "Route 43",
+    "width": 47,
+    "height": 48,
+    "tilesetId": 23,
+    "eventCount": 6
+  },
+  {
+    "id": 132,
+    "name": "Lake of Rage",
+    "width": 96,
+    "height": 70,
+    "tilesetId": 23,
+    "eventCount": 7
+  },
+  {
+    "id": 133,
+    "name": "Route 44",
+    "width": 94,
+    "height": 44,
+    "tilesetId": 23,
+    "eventCount": 6
+  },
+  {
+    "id": 134,
+    "name": "Ice Path",
+    "width": 98,
+    "height": 98,
+    "tilesetId": 22,
+    "eventCount": 9
+  },
+  {
+    "id": 135,
+    "name": "Ice Path B1F",
+    "width": 64,
+    "height": 70,
+    "tilesetId": 22,
+    "eventCount": 3
+  },
+  {
+    "id": 136,
+    "name": "Ice Path B2F",
+    "width": 80,
+    "height": 64,
+    "tilesetId": 22,
+    "eventCount": 3
+  },
+  {
+    "id": 137,
+    "name": "Ice Path B3F",
+    "width": 56,
+    "height": 48,
+    "tilesetId": 22,
+    "eventCount": 3
+  },
+  {
+    "id": 138,
+    "name": "Route 45",
+    "width": 50,
+    "height": 90,
+    "tilesetId": 23,
+    "eventCount": 11
+  },
+  {
+    "id": 139,
+    "name": "Dark Cave East",
+    "width": 98,
+    "height": 98,
+    "tilesetId": 22,
+    "eventCount": 16
+  },
+  {
+    "id": 140,
+    "name": "Route 46",
+    "width": 62,
+    "height": 71,
+    "tilesetId": 23,
+    "eventCount": 4
+  },
+  {
+    "id": 141,
+    "name": "Route 47",
+    "width": 112,
+    "height": 68,
+    "tilesetId": 23,
+    "eventCount": 12
+  },
+  {
+    "id": 142,
+    "name": "Route 48",
+    "width": 56,
+    "height": 34,
+    "tilesetId": 23,
+    "eventCount": 3
+  },
+  {
+    "id": 143,
+    "name": "Peaceful Garden",
+    "width": 48,
+    "height": 26,
+    "tilesetId": 23,
+    "eventCount": 7
+  },
+  {
+    "id": 144,
+    "name": "Goldenrod Sea Path",
+    "width": 148,
+    "height": 47,
+    "tilesetId": 23,
+    "eventCount": 9
+  },
+  {
+    "id": 145,
+    "name": "Olivine Sea Path",
+    "width": 48,
+    "height": 148,
+    "tilesetId": 23,
+    "eventCount": 11
+  },
+  {
+    "id": 146,
+    "name": "South Rock Cave",
+    "width": 54,
+    "height": 39,
+    "tilesetId": 22,
+    "eventCount": 10
+  },
+  {
+    "id": 147,
+    "name": "Abandoned Mine",
+    "width": 53,
+    "height": 40,
+    "tilesetId": 22,
+    "eventCount": 8
+  },
+  {
+    "id": 148,
+    "name": "Abandoned Mine B1F",
+    "width": 52,
+    "height": 40,
+    "tilesetId": 22,
+    "eventCount": 8
+  },
+  {
+    "id": 149,
+    "name": "Abandoned Mine B2F",
+    "width": 59,
+    "height": 51,
+    "tilesetId": 22,
+    "eventCount": 7
+  },
+  {
+    "id": 150,
+    "name": "Abandoned Mine B3F",
+    "width": 40,
+    "height": 40,
+    "tilesetId": 22,
+    "eventCount": 7
+  },
+  {
+    "id": 151,
+    "name": "Abandoned Mine B4F",
+    "width": 40,
+    "height": 40,
+    "tilesetId": 22,
+    "eventCount": 10
+  },
+  {
+    "id": 152,
+    "name": "North Rock Cave",
+    "width": 52,
+    "height": 32,
+    "tilesetId": 22,
+    "eventCount": 3
+  },
+  {
+    "id": 153,
+    "name": "2층",
+    "width": 30,
+    "height": 20,
+    "tilesetId": 25,
+    "eventCount": 26
+  },
+  {
+    "id": 154,
+    "name": "레드의집",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 155,
+    "name": "레드의방",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 156,
+    "name": "그린의집",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 157,
+    "name": "Pokémon Lab",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 10
+  },
+  {
+    "id": 158,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 11
+  },
+  {
+    "id": 159,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 6
+  },
+  {
+    "id": 160,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 7
+  },
+  {
+    "id": 161,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 162,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 6
+  },
+  {
+    "id": 163,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 164,
+    "name": "Gate 2",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 165,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 166,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 9
+  },
+  {
+    "id": 167,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 4
+  },
+  {
+    "id": 168,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 169,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 170,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 171,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 172,
+    "name": "MAP172",
+    "width": 40,
+    "height": 20,
+    "tilesetId": 22,
+    "eventCount": 4
+  },
+  {
+    "id": 173,
+    "name": "MAP173",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 11
+  },
+  {
+    "id": 174,
+    "name": "Gym",
+    "width": 20,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 6
+  },
+  {
+    "id": 175,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 7
+  },
+  {
+    "id": 176,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 8
+  },
+  {
+    "id": 177,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 4
+  },
+  {
+    "id": 178,
+    "name": "3층",
+    "width": 30,
+    "height": 20,
+    "tilesetId": 25,
+    "eventCount": 34
+  },
+  {
+    "id": 179,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 180,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 181,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 182,
+    "name": "Gym",
+    "width": 20,
+    "height": 40,
+    "tilesetId": 25,
+    "eventCount": 11
+  },
+  {
+    "id": 183,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 184,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 8
+  },
+  {
+    "id": 185,
+    "name": "Power Plant",
+    "width": 50,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 27
+  },
+  {
+    "id": 186,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 9
+  },
+  {
+    "id": 187,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 6
+  },
+  {
+    "id": 188,
+    "name": "Fan Club",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 17
+  },
+  {
+    "id": 189,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 190,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 6
+  },
+  {
+    "id": 191,
+    "name": "Gate",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 192,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 193,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 194,
+    "name": "Gym",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 195,
+    "name": "Battle House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 9
+  },
+  {
+    "id": 196,
+    "name": "Gym",
+    "width": 20,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 51
+  },
+  {
+    "id": 197,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 9
+  },
+  {
+    "id": 198,
+    "name": "Cedolan Dept. 1F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 5
+  },
+  {
+    "id": 199,
+    "name": "Cedolan Dept. 2F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 5
+  },
+  {
+    "id": 200,
+    "name": "Cedolan Dept. 3F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 4
+  },
+  {
+    "id": 201,
+    "name": "Cedolan Dept. 4F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 4
+  },
+  {
+    "id": 202,
+    "name": "Cedolan Dept. 5F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 5
+  },
+  {
+    "id": 203,
+    "name": "Cedolan Dept. Rooftop",
+    "width": 32,
+    "height": 20,
+    "tilesetId": 10,
+    "eventCount": 1
+  },
+  {
+    "id": 204,
+    "name": "Cedolan Dept. Elevator",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 10,
+    "eventCount": 5
+  },
+  {
+    "id": 205,
+    "name": "Gym",
+    "width": 30,
+    "height": 35,
+    "tilesetId": 25,
+    "eventCount": 11
+  },
+  {
+    "id": 206,
+    "name": "-",
+    "width": 25,
+    "height": 25,
+    "tilesetId": 25,
+    "eventCount": 9
+  },
+  {
+    "id": 207,
+    "name": "\\PN Suite",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 7
+  },
+  {
+    "id": 208,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 6
+  },
+  {
+    "id": 209,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 210,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 211,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 10
+  },
+  {
+    "id": 212,
+    "name": "지하복도",
+    "width": 70,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 12
+  },
+  {
+    "id": 213,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 10
+  },
+  {
+    "id": 214,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 6
+  },
+  {
+    "id": 215,
+    "name": "Fighting Dojo",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 9
+  },
+  {
+    "id": 216,
+    "name": "Gym",
+    "width": 30,
+    "height": 35,
+    "tilesetId": 25,
+    "eventCount": 21
+  },
+  {
+    "id": 217,
+    "name": "Silph Co.",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 10
+  },
+  {
+    "id": 218,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 7
+  },
+  {
+    "id": 219,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 220,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 221,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 10
+  },
+  {
+    "id": 222,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 4
+  },
+  {
+    "id": 223,
+    "name": "방송국",
+    "width": 31,
+    "height": 20,
+    "tilesetId": 3,
+    "eventCount": 12
+  },
+  {
+    "id": 224,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 225,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 226,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 227,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 10
+  },
+  {
+    "id": 228,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 4
+  },
+  {
+    "id": 229,
+    "name": "Gym",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 12
+  },
+  {
+    "id": 230,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 231,
+    "name": "식당",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 7
+  },
+  {
+    "id": 232,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 233,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 7
+  },
+  {
+    "id": 234,
+    "name": "Safari Zone gate",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 8
+  },
+  {
+    "id": 235,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 7
+  },
+  {
+    "id": 236,
+    "name": "Gate",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 237,
+    "name": "Diglett's Cave",
+    "width": 26,
+    "height": 24,
+    "tilesetId": 22,
+    "eventCount": 2
+  },
+  {
+    "id": 238,
+    "name": "숨겨진 정원",
+    "width": 40,
+    "height": 25,
+    "tilesetId": 21,
+    "eventCount": 9
+  },
+  {
+    "id": 239,
+    "name": "MAP239",
+    "width": 20,
+    "height": 20,
+    "tilesetId": 25,
+    "eventCount": 7
+  },
+  {
+    "id": 240,
+    "name": "페 건설장",
+    "width": 35,
+    "height": 25,
+    "tilesetId": 22,
+    "eventCount": 6
+  },
+  {
+    "id": 241,
+    "name": "MAP241",
+    "width": 35,
+    "height": 29,
+    "tilesetId": 21,
+    "eventCount": 11
+  },
+  {
+    "id": 242,
+    "name": "들판 에리어",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 21,
+    "eventCount": 9
+  },
+  {
+    "id": 243,
+    "name": "늪지 에리어",
+    "width": 30,
+    "height": 25,
+    "tilesetId": 21,
+    "eventCount": 5
+  },
+  {
+    "id": 244,
+    "name": "타이가 에리어",
+    "width": 30,
+    "height": 25,
+    "tilesetId": 21,
+    "eventCount": 7
+  },
+  {
+    "id": 245,
+    "name": "MAP245",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 21,
+    "eventCount": 8
+  },
+  {
+    "id": 246,
+    "name": "MAP246",
+    "width": 60,
+    "height": 15,
+    "tilesetId": 21,
+    "eventCount": 0
+  },
+  {
+    "id": 247,
+    "name": "뜨거운동굴",
+    "width": 20,
+    "height": 20,
+    "tilesetId": 22,
+    "eventCount": 3
+  },
+  {
+    "id": 248,
+    "name": "MAP248",
+    "width": 30,
+    "height": 25,
+    "tilesetId": 22,
+    "eventCount": 7
+  },
+  {
+    "id": 249,
+    "name": "MAP249",
+    "width": 20,
+    "height": 20,
+    "tilesetId": 22,
+    "eventCount": 2
+  },
+  {
+    "id": 250,
+    "name": "MAP250",
+    "width": 20,
+    "height": 20,
+    "tilesetId": 22,
+    "eventCount": 2
+  },
+  {
+    "id": 251,
+    "name": "MAP251",
+    "width": 40,
+    "height": 30,
+    "tilesetId": 22,
+    "eventCount": 4
+  },
+  {
+    "id": 252,
+    "name": "MAP252",
+    "width": 20,
+    "height": 50,
+    "tilesetId": 21,
+    "eventCount": 0
+  },
+  {
+    "id": 253,
+    "name": "지하1층",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 18
+  },
+  {
+    "id": 254,
+    "name": "사장실",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 20
+  },
+  {
+    "id": 255,
+    "name": "1번엘베",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 10,
+    "eventCount": 5
+  },
+  {
+    "id": 256,
+    "name": "2번엘베",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 10,
+    "eventCount": 5
+  },
+  {
+    "id": 257,
+    "name": "Museum",
+    "width": 27,
+    "height": 20,
+    "tilesetId": 20,
+    "eventCount": 15
+  },
+  {
+    "id": 258,
+    "name": "MAP258",
+    "width": 27,
+    "height": 20,
+    "tilesetId": 20,
+    "eventCount": 21
+  },
+  {
+    "id": 259,
+    "name": "MAP259",
+    "width": 40,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 6
+  },
+  {
+    "id": 260,
+    "name": "MAP260",
+    "width": 35,
+    "height": 32,
+    "tilesetId": 25,
+    "eventCount": 8
+  },
+  {
+    "id": 261,
+    "name": "MAP261",
+    "width": 35,
+    "height": 32,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 262,
+    "name": "Gate",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 263,
+    "name": "MAP263",
+    "width": 20,
+    "height": 60,
+    "tilesetId": 21,
+    "eventCount": 0
+  },
+  {
+    "id": 264,
+    "name": "MAP264",
+    "width": 20,
+    "height": 60,
+    "tilesetId": 21,
+    "eventCount": 0
+  },
+  {
+    "id": 265,
+    "name": "MAP265",
+    "width": 35,
+    "height": 32,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 266,
+    "name": "Port",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 6
+  },
+  {
+    "id": 267,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 8
+  },
+  {
+    "id": 268,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 4
+  },
+  {
+    "id": 269,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 270,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 271,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 272,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 273,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 274,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 275,
+    "name": "MAP275",
+    "width": 35,
+    "height": 20,
+    "tilesetId": 16,
+    "eventCount": 6
+  },
+  {
+    "id": 276,
+    "name": "Gym",
+    "width": 20,
+    "height": 25,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 277,
+    "name": "Gold's House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 278,
+    "name": "Gold's Room",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 1
+  },
+  {
+    "id": 279,
+    "name": "Elm's Lab",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 280,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 9
+  },
+  {
+    "id": 281,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 282,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 1
+  },
+  {
+    "id": 283,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 4
+  },
+  {
+    "id": 284,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 285,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 286,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 287,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 288,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 289,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 9
+  },
+  {
+    "id": 290,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 5
+  },
+  {
+    "id": 291,
+    "name": "Gym",
+    "width": 20,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 292,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 293,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 294,
+    "name": "학교",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 6
+  },
+  {
+    "id": 295,
+    "name": "모다피의 탑",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 296,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 7
+  },
+  {
+    "id": 297,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 4
+  },
+  {
+    "id": 298,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 299,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 300,
+    "name": "Gym",
+    "width": 20,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 301,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 9
+  },
+  {
+    "id": 302,
+    "name": "MAP302",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 2
+  },
+  {
+    "id": 303,
+    "name": "지하통로",
+    "width": 20,
+    "height": 40,
+    "tilesetId": 3,
+    "eventCount": 4
+  },
+  {
+    "id": 304,
+    "name": "꽃집",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 305,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 306,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 307,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 308,
+    "name": "Cedolan Dept. 1F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 4
+  },
+  {
+    "id": 309,
+    "name": "Cedolan Dept. 2F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 5
+  },
+  {
+    "id": 310,
+    "name": "Cedolan Dept. 3F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 6
+  },
+  {
+    "id": 311,
+    "name": "Cedolan Dept. 4F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 4
+  },
+  {
+    "id": 312,
+    "name": "Cedolan Dept. 5F",
+    "width": 20,
+    "height": 17,
+    "tilesetId": 10,
+    "eventCount": 5
+  },
+  {
+    "id": 313,
+    "name": "Cedolan Dept. Rooftop",
+    "width": 32,
+    "height": 20,
+    "tilesetId": 10,
+    "eventCount": 2
+  },
+  {
+    "id": 314,
+    "name": "Cedolan Dept. Elevator",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 10,
+    "eventCount": 5
+  },
+  {
+    "id": 315,
+    "name": "Gym",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 316,
+    "name": "Magnet Train Station",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 4
+  },
+  {
+    "id": 317,
+    "name": "Port",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 318,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 319,
+    "name": "방송국",
+    "width": 31,
+    "height": 20,
+    "tilesetId": 3,
+    "eventCount": 6
+  },
+  {
+    "id": 320,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 6
+  },
+  {
+    "id": 321,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 10
+  },
+  {
+    "id": 322,
+    "name": "Barrier Station",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 323,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 324,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 325,
+    "name": "전통무용",
+    "width": 30,
+    "height": 20,
+    "tilesetId": 25,
+    "eventCount": 9
+  },
+  {
+    "id": 326,
+    "name": "Gym",
+    "width": 20,
+    "height": 20,
+    "tilesetId": 25,
+    "eventCount": 58
+  },
+  {
+    "id": 327,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 9
+  },
+  {
+    "id": 328,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 329,
+    "name": "Gym",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 330,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 331,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 332,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 333,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 334,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 8
+  },
+  {
+    "id": 335,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 5
+  },
+  {
+    "id": 336,
+    "name": "Gym",
+    "width": 25,
+    "height": 25,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 337,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 338,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 339,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 8
+  },
+  {
+    "id": 340,
+    "name": "Town Mart",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 5,
+    "eventCount": 5
+  },
+  {
+    "id": 341,
+    "name": "Gym",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 342,
+    "name": "Pokemon League Reception Gate",
+    "width": 30,
+    "height": 30,
+    "tilesetId": 3,
+    "eventCount": 7
+  },
+  {
+    "id": 343,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 344,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 345,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 346,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 347,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 8
+  },
+  {
+    "id": 348,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 349,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 350,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 351,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 352,
+    "name": "MAP352",
+    "width": 32,
+    "height": 24,
+    "tilesetId": 6,
+    "eventCount": 39
+  },
+  {
+    "id": 353,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 7
+  },
+  {
+    "id": 354,
+    "name": "은빛산",
+    "width": 30,
+    "height": 80,
+    "tilesetId": 22,
+    "eventCount": 2
+  },
+  {
+    "id": 355,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 356,
+    "name": "알프유적",
+    "width": 60,
+    "height": 60,
+    "tilesetId": 23,
+    "eventCount": 11
+  },
+  {
+    "id": 357,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 5
+  },
+  {
+    "id": 358,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 359,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 360,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 2
+  },
+  {
+    "id": 361,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 362,
+    "name": "MAP362",
+    "width": 40,
+    "height": 30,
+    "tilesetId": 22,
+    "eventCount": 7
+  },
+  {
+    "id": 363,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 7
+  },
+  {
+    "id": 364,
+    "name": "Poke Center",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 4,
+    "eventCount": 7
+  },
+  {
+    "id": 365,
+    "name": "House",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 25,
+    "eventCount": 3
+  },
+  {
+    "id": 366,
+    "name": "MAP366",
+    "width": 30,
+    "height": 20,
+    "tilesetId": 3,
+    "eventCount": 4
+  },
+  {
+    "id": 367,
+    "name": "MAP367",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 4
+  },
+  {
+    "id": 368,
+    "name": "MAP368",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 2
+  },
+  {
+    "id": 369,
+    "name": "MAP369",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 22,
+    "eventCount": 2
+  },
+  {
+    "id": 370,
+    "name": "MAP370",
+    "width": 30,
+    "height": 27,
+    "tilesetId": 22,
+    "eventCount": 15
+  },
+  {
+    "id": 371,
+    "name": "MAP371",
+    "width": 50,
+    "height": 50,
+    "tilesetId": 1,
+    "eventCount": 4
+  },
+  {
+    "id": 372,
+    "name": "MAP372",
+    "width": 40,
+    "height": 40,
+    "tilesetId": 2,
+    "eventCount": 35
+  },
+  {
+    "id": 373,
+    "name": "Faraday Island",
+    "width": 29,
+    "height": 31,
+    "tilesetId": 6,
+    "eventCount": 3
+  },
+  {
+    "id": 374,
+    "name": "MAP374",
+    "width": 60,
+    "height": 60,
+    "tilesetId": 7,
+    "eventCount": 14
+  },
+  {
+    "id": 375,
+    "name": "MAP375",
+    "width": 40,
+    "height": 40,
+    "tilesetId": 7,
+    "eventCount": 4
+  },
+  {
+    "id": 376,
+    "name": "MAP376",
+    "width": 40,
+    "height": 30,
+    "tilesetId": 8,
+    "eventCount": 7
+  },
+  {
+    "id": 377,
+    "name": "MAP377",
+    "width": 21,
+    "height": 15,
+    "tilesetId": 12,
+    "eventCount": 3
+  },
+  {
+    "id": 378,
+    "name": "MAP378",
+    "width": 40,
+    "height": 40,
+    "tilesetId": 12,
+    "eventCount": 2
+  },
+  {
+    "id": 379,
+    "name": "MAP379",
+    "width": 40,
+    "height": 40,
+    "tilesetId": 13,
+    "eventCount": 2
+  },
+  {
+    "id": 380,
+    "name": "PWT",
+    "width": 70,
+    "height": 70,
+    "tilesetId": 14,
+    "eventCount": 27
+  },
+  {
+    "id": 381,
+    "name": "MAP381",
+    "width": 32,
+    "height": 24,
+    "tilesetId": 18,
+    "eventCount": 11
+  },
+  {
+    "id": 382,
+    "name": "Battle Factory",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 6
+  },
+  {
+    "id": 383,
+    "name": "Battle Factory intro corridor",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 1
+  },
+  {
+    "id": 384,
+    "name": "Battle Factory arena",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 2
+  },
+  {
+    "id": 385,
+    "name": "Battle Factory corridor",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 3,
+    "eventCount": 1
+  },
+  {
+    "id": 386,
+    "name": "Battle Tower",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 18,
+    "eventCount": 12
+  },
+  {
+    "id": 387,
+    "name": "Stadium Cup lobby",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 18,
+    "eventCount": 11
+  },
+  {
+    "id": 388,
+    "name": "Battle Tower arena",
+    "width": 20,
+    "height": 15,
+    "tilesetId": 18,
+    "eventCount": 2
+  }
+]

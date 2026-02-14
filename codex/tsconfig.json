@@ -1,0 +1,12 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true
+  },
+  "exclude": [
+    "reference_old/**",
+    "codex/reference_old/**",
+    "src/screens/MapEditorScreen_CLEAN.tsx",
+    "src/screens/MapEditorScreen_simple.tsx"
+  ]
+}
